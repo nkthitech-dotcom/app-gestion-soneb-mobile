@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Gestion SONEB",
+    "slug": "gestion-soneb",
+    "scheme": "gestionsoneb",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B5FA5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.soneb.gestion",
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.soneb.gestion",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B5FA5",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sharing"
+    ]
+  }
+}
